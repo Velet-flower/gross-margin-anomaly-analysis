@@ -1,6 +1,10 @@
 # 毛利率异常下滑分析（2018.01–2018.08 连锁超市销售）
 
 **用 Power BI 把 4 万条门店销售明细做成一套能"下钻到单日单品"的毛利诊断报表。**
+<img width="800" height="430" alt="demo" src="https://github.com/user-attachments/assets/d36b1058-f3f7-4ec8-ae08-fdc543c5d151" />
+
+https://github.com/user-attachments/assets/e7c6d9a9-a294-4b65-b9b5-70b7320eeedc
+
 
 ![Power BI 报表演示](demo/demo.gif)
 
