@@ -1,14 +1,12 @@
 # 毛利率异常下滑分析（2018.01–2018.08 连锁超市销售）
 
 **用 Power BI 把 4 万条门店销售明细做成一套能"下钻到单日单品"的毛利诊断报表。**
-<img width="800" height="430" alt="demo" src="https://github.com/user-attachments/assets/d36b1058-f3f7-4ec8-ae08-fdc543c5d151" />
+
+**🎬 Power BI 报表实操演示（25 秒，有声）**
 
 https://github.com/user-attachments/assets/e7c6d9a9-a294-4b65-b9b5-70b7320eeedc
 
-
-![Power BI 报表演示](demo/demo.gif)
-
-> 🎬 上方是 Power BI 报表实录（25 秒，静音循环）｜[下载完整视频（含讲解）](demo/demo.mp4) · [打开 PBIX 源文件](rh/%E6%AF%9B%E5%88%A9%E7%8E%87%E5%BC%82%E5%B8%B8%E4%B8%8B%E6%BB%91%E5%88%86%E6%9E%90.pbix)
+> [下载演示视频（mp4，1.2 MB）](https://github.com/user-attachments/assets/e7c6d9a9-a294-4b65-b9b5-70b7320eeedc) · [打开 PBIX 源文件](rh/%E6%AF%9B%E5%88%A9%E7%8E%87%E5%BC%82%E5%B8%B8%E4%B8%8B%E6%BB%91%E5%88%86%E6%9E%90.pbix)
 
 ---
 
@@ -109,10 +107,6 @@ https://github.com/user-attachments/assets/e7c6d9a9-a294-4b65-b9b5-70b7320eeedc
 ```
 .
 ├── README.md                  # 项目介绍与结论（本文件）
-├── demo/
-│   ├── demo.gif               # README 顶部的报表实录（静音循环）
-│   ├── demo.mp4               # 完整演示视频（H.264，含讲解）
-│   └── poster.jpg             # 视频封面
 ├── docs/
 │   ├── 数据字典.md             # 三张表的字段、口径、数据质量
 │   └── 分析报告.md             # 完整分析过程与验证数据
