@@ -96,23 +96,29 @@
 │   └── 分析报告.md             # 完整分析过程与验证数据
 ├── analysis/
 │   └── margin_analysis.py     # Python 复核脚本，复现本页所有数字
-└── （数据文件见 Releases）
+└── rh/                        # 原始数据与 Power BI 报表
+    ├── 商品销售明细表.xlsx
+    ├── 门店信息维度表.xlsx
+    ├── 商品信息维度表.xlsx
+    └── 毛利率异常下滑分析.pbix
 ```
 
-原始数据与 Power BI 报表体积较大，通过 **Releases** 分发：
+### 数据文件下载
 
 | 文件 | 说明 |
 | --- | --- |
-| `商品销售明细表.xlsx` | 40,514 行事实表 |
-| `门店信息维度表.xlsx` | 312 家门店维度 |
-| `商品信息维度表.xlsx` | 23 个商品维度 |
-| `毛利率异常下滑分析.pbix` | 两页 Power BI 报表 |
+| [商品销售明细表.xlsx](rh/%E5%95%86%E5%93%81%E9%94%80%E5%94%AE%E6%98%8E%E7%BB%86%E8%A1%A8.xlsx) | 40,514 行事实表（1.9 MB） |
+| [门店信息维度表.xlsx](rh/%E9%97%A8%E5%BA%97%E4%BF%A1%E6%81%AF%E7%BB%B4%E5%BA%A6%E8%A1%A8.xlsx) | 312 家门店维度 |
+| [商品信息维度表.xlsx](rh/%E5%95%86%E5%93%81%E4%BF%A1%E6%81%AF%E7%BB%B4%E5%BA%A6%E8%A1%A8.xlsx) | 23 个商品维度 |
+| [毛利率异常下滑分析.pbix](rh/%E6%AF%9B%E5%88%A9%E7%8E%87%E5%BC%82%E5%B8%B8%E4%B8%8B%E6%BB%91%E5%88%86%E6%9E%90.pbix) | 两页 Power BI 报表 |
+
+> 打开文件页后点右上角 **Download raw file** 即可下载。
 
 ## 八、复现方式
 
 ```bash
 # 1. 把三个 xlsx 和本仓库放到同一目录，或指定数据目录
-python analysis/margin_analysis.py --data-dir /path/to/data
+python analysis/margin_analysis.py --data-dir rh
 
 # 2. 或用 Power BI Desktop 打开 .pbix，数据源改为本地三个 xlsx 后刷新
 ```
