@@ -2,7 +2,7 @@
 
 **用 Power BI 把 4 万条门店销售明细做成一套能"下钻到单日单品"的毛利诊断报表。**
 
-**🎬 Power BI 报表实操演示（25 秒，有声）**
+🎬 Power BI 报表实操演示
 
 https://github.com/user-attachments/assets/e7c6d9a9-a294-4b65-b9b5-70b7320eeedc
 
